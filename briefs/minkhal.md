@@ -14,9 +14,11 @@ price check, compare, dealers, rentals and finance. The Android app is a shell t
 - Sign-in is Google or Apple only. NEVER enter any Google or Apple account, e-mail or password.
   When a flow needs sign-in (selling a car, messages, favourites, alerts), check that the
   sign-in wall is clear and explains why, report anything confusing, then go back and continue.
-- This is the LIVE production site. You may submit forms that work without an account
-  (feedback, contact, lead or dealer forms), but start every text you type there with
-  `[AI-TEST]`, use the test e-mail from AGENT_BRIEF.md, and use the phone number 0500000000.
+- This is the LIVE production site. NEVER submit a form that goes to a dealer, seller, store,
+  finance or rental partner (lead, «اطلب», «تواصل مع المعرض», finance or rental requests): they
+  reach real businesses. Fill such a form to check its layout and validation, then leave
+  without sending. The only form you may send is Minkhal's own site feedback (like/dislike
+  and a comment): start the comment with `[AI-TEST]`. Never type a phone number or e-mail.
   Never report or flag a real ad, and never contact a real seller.
 - Tapping an ad from another site (Haraj, Syarah, OpenSooq...) leaves Minkhal: check that it
   opens, then come back. Don't test the other site.
